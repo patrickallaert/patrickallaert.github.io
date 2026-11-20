@@ -32,7 +32,7 @@ This file captures product and content decisions for the rebuild so future sessi
   - Contact
   - Legal
 - Most content will initially be maintained directly by the user.
-- Site and class schedule data is maintained in `src/data/site.json` and rendered into marked regions of the static pages during the build.
+- Shared site and class schedule data is maintained in `src/data/site.json`.
 - Current registration flow should be kept for V1.
 - Registration is not permanently open.
 - Registration, when open, should target the next trimester only.
@@ -51,7 +51,7 @@ This file captures product and content decisions for the rebuild so future sessi
 - Preferred implementation is a simple static site.
 - `docs/` is both the GitHub Pages publication directory and the directly edited HTML location for the MVP.
 - There should be no separate `site/` source directory.
-- Build scripts may update marked regions inside `docs/**/*.html`; hand edits should stay outside generated markers.
+- PHP renders shared programme and event data directly from `src/data/site.json`; the build only compiles CSS and bundles browser scripts.
 - Generated class, level, and venue schedule content should be changed through structured data, then rebuilt.
 - Public URLs should be extensionless and directory-based:
   - prefer `/classes/` over `/classes.html`

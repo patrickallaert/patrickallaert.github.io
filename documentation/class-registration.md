@@ -1,6 +1,6 @@
 # Class registration modes
 
-Edit `docs/register/index.html` directly. Both modes use the same page, sections,
+Edit `src/View/Pages/Register.php` directly. Both modes use the same page, sections,
 and styles; no JavaScript switch, hidden form, or build setting is needed.
 Keep the menu link, canonical URL, social metadata, and `#prices` anchor in both
 modes. The descriptions in the page head are intentionally mode-independent.

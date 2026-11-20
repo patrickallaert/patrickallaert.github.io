@@ -11,7 +11,7 @@ that cannot be derived safely.
 - `schedule` contains the recurring class slots for a trimester.
 - `events` contains only the information needed by the calendar, shared programme pages, or featured-event promotion. Event-page content is edited directly in `docs/`.
 - `freeIntros` contains only the information needed to add free introductions and Level 1 trials to the calendar. An `event` reuses a recurring event; a `course` reuses a scheduled class and identifies it as a free trial.
-- `featuredEvent` identifies the entry in `events` promoted across the site. Set it to `null` to remove the global banner and the promotional blocks from Home and Events. Promotional links always lead to the event page, never directly to its registration form.
+- `featuredEvent` identifies the entry in `events` promoted across the site. The shared PHP layout renders the banner, and Home and Events render their promotional blocks from the same selection. Set it to `null` to remove all promotion without an asset build. Promotional links always lead to the event page, never directly to its registration form.
 - `venues`, `teachers`, and `courses` provide shared labels and course-specific display options.
 
 ## Derived By The Generator
@@ -31,7 +31,6 @@ that cannot be derived safely.
 - `scripts/build-levels.js` replaces the `course-sessions:<course-id>` blocks in `docs/levels/index.html`.
 - `scripts/build-venues.js` replaces the `venue-sessions:<venue-id>` blocks in `docs/venues/index.html`.
 - `scripts/build-calendar.js` writes all individual class and event occurrences into the calendar block in `docs/events/index.html`.
-- `scripts/build-featured-event.js` replaces the `featured-event-banner`, `featured-event-home`, and `featured-event-summary` blocks in `docs/`.
 - `scripts/build-links.js` creates the communication link list and its downloadable SVG and PNG QR codes. Upcoming guest events are derived from `site.json`; stable destinations are kept in the script so they do not enlarge programme data.
 
 For the MVP, `docs/` is both the GitHub Pages publication directory and the
