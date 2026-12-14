@@ -34,6 +34,9 @@ foreach ([
     assert(\count($socials) === 1 && $socials[0]["start"] === "{$date}T$start:00" && $socials[0]["end"] === "{$date}T$end:00");
 }
 
+assert(!\array_any($events, static fn ($event) => $event["url"] === "/events/#praticas"
+    && \in_array(\substr($event["start"], 0, 10), ["2026-12-23", "2026-12-27", "2026-12-30"], true)));
+
 $classes = \array_values(\array_filter($events, static fn ($event) =>
     $event["start"] >= "2027-01-11" && $event["start"] < "2027-04" && $event["category"] === "classes"));
 assert(\count($classes) === 77);

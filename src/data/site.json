@@ -198,6 +198,7 @@
       "venue": "dublin",
       "time": "19:00-22:00",
       "timeOverrides": { "2027-01-10": "20:00-22:00" },
+      "excludedDates": ["2026-12-27"],
       "recurrence": {
         "starts": "2026-09-20",
         "ends": "2027-06-27",
@@ -210,6 +211,7 @@
       "venue": "dublin",
       "time": "20:15-22:30",
       "timeOverrides": { "2026-12-16": "20:00-22:30", "2027-01-06": "20:00-22:30" },
+      "excludedDates": ["2026-12-23", "2026-12-30"],
       "note": "Open practice · No registration required",
       "recurrence": {
         "starts": "2026-09-23",
