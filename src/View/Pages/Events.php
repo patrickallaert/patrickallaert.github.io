@@ -68,6 +68,7 @@ final class Events extends Page
       <h2>Forró Práticas</h2>
       <p>Join us for weekly forró práticas on Sundays and Wednesdays: an opportunity to dance, practice, and reconnect.</p>
       <p>On <a href="/try-forro/#free-sessions">free initiation dates</a>, check the calendar for the social’s start time.</p>
+      <p>On <time datetime="2026-12-20">20 December</time>, <a href="/events/2026-12-forro-natalino/">Forró Natalino</a> replaces the regular Sunday prática.</p>
       <ul>
         <li>No partner needed.</li>
         <li>No registration required.</li>
@@ -93,7 +94,7 @@ final class Events extends Page
         </dl>
 
         <p><strong>Venue:</strong> <a href="/venues/#dublin">Salle Dublin</a></p>
-        <p><strong>Contribution:</strong> voluntary contribution of €3-4</p>
+        <p><strong>Regular prática contribution:</strong> voluntary contribution of €3-4</p>
         <p>If you have questions, you can write to <a href="mailto:info@conexao.be">info@conexao.be</a>.</p>
       </div>
     </section>

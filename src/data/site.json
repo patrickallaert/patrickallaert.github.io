@@ -1,5 +1,5 @@
 {
-  "featuredEvent": null,
+  "featuredEvent": "2026-12-forro-natalino",
   "freeIntros": [
     { "date": "2026-12-16", "time": "19:00-20:00", "venue": "dublin", "followedBy": "wednesday-pratica" },
     { "date": "2027-01-04", "time": "19:30-20:45", "venue": "brochet", "course": "level-1" },
@@ -92,6 +92,19 @@
     }
   },
   "events": {
+    "2026-12-forro-natalino": {
+      "title": "Forró Natalino",
+      "label": "18:00–22:00 · Salle Dublin",
+      "summary": "Celebrate the end of the trimester with forró, a potluck and your most colourful Christmas socks.",
+      "image": "/assets/events/2026-12-forro-natalino.webp",
+      "imageAlt": "",
+      "imageHeight": 1350,
+      "category": "social-dancing",
+      "dates": ["2026-12-20"],
+      "time": "18:00-22:00",
+      "venue": "dublin",
+      "url": "/events/2026-12-forro-natalino/"
+    },
     "world-cafe": {
       "title": "Worlds Café: The relationship between forró and social & political life",
       "label": "18:00–19:00 · Salle Dublin",
@@ -198,7 +211,7 @@
       "venue": "dublin",
       "time": "19:00-22:00",
       "timeOverrides": { "2027-01-10": "20:00-22:00" },
-      "excludedDates": ["2026-12-27"],
+      "excludedDates": ["2026-12-20", "2026-12-27"],
       "recurrence": {
         "starts": "2026-09-20",
         "ends": "2027-06-27",

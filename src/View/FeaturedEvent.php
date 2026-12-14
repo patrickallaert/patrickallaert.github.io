@@ -59,7 +59,7 @@ final class FeaturedEvent
                 </ul>
             </div>
             <figure>
-                <img src="<?php echo \htmlspecialchars($this->event["image"]); ?>" alt="<?php echo \htmlspecialchars($this->event["imageAlt"]); ?>" width="1080" height="1920" loading="<?php echo $eager ? "eager" : "lazy"; ?>" decoding="async">
+                <img src="<?php echo \htmlspecialchars($this->event["image"]); ?>" alt="<?php echo \htmlspecialchars($this->event["imageAlt"]); ?>" width="1080" height="<?php echo (int)($this->event["imageHeight"] ?? 1920); ?>" loading="<?php echo $eager ? "eager" : "lazy"; ?>" decoding="async">
             </figure>
         </section>
 <?php
