@@ -197,6 +197,14 @@ final class About extends Page
         <p>Vero is a creative and versatile dancer who constantly draws inspiration from a variety of dance styles, adding depth and uniqueness to her forró. Her approach to dancing emphasizes fluidity and self-expression, making every moment on the dance floor engaging and memorable.</p>
         <p>In her teaching, Vero focuses on helping students enhance their technique and bring comfort and confidence to their dancing. Her thoughtful guidance and eye for detail ensure that students leave her classes feeling both accomplished and inspired to keep improving.</p>
       </article>
+      <article id="pia">
+        <h3>Pia</h3>
+        <p>Joining the teaching team for the January–March 2027 trimester.</p>
+      </article>
+      <article id="miguel">
+        <h3>Miguel</h3>
+        <p>Joining the teaching team for the January–March 2027 trimester.</p>
+      </article>
       </div>
     </section>
 

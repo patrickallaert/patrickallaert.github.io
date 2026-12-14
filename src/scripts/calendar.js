@@ -8,7 +8,8 @@ import "fullcalendar/themes/classic/theme.css";
 import "fullcalendar/themes/classic/palette.css";
 
 const calendarElement = document.querySelector("#calendar-viewer");
-const events = JSON.parse(document.querySelector("#calendar-data").textContent);
+const events = JSON.parse(document.querySelector("#calendar-data").textContent)
+    .map(({ classNames, ...event }) => ({ ...event, className: classNames.join(" ") }));
 const wideScreen = window.matchMedia("(min-width: 48rem)");
 
 const visibleEvents = () => {
@@ -48,7 +49,6 @@ const calendar = new Calendar(calendarElement, {
         const venue = event.extendedProps.venue;
         const label = venue ? `${event.title}, ${venue}` : event.title;
 
-        el.classList.add(event.extendedProps.category);
         if (event.extendedProps.categories.length > 1) el.classList.add("free-trial");
         el.setAttribute("aria-label", label);
         el.title = label;

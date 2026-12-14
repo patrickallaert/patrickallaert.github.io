@@ -47,7 +47,7 @@ final class Links extends Page
             ...($upcoming ? ["upcoming-events" => ["Upcoming events", $upcoming]] : []),
             "course-levels" => ["Course levels", \array_map(
                 static fn ($id) => [$id, \Conexao\Programme::course($data, $id)["title"], "/levels/#$id"],
-                ["level-1", "level-2", "level-3", "level-4", "lead-follow", "roots"],
+                ["level-1", "level-2", "level-3", "level-4", "lead-follow", "roots", "dojo"],
             )],
             "community" => ["Community and organisation", [
                 ["safer-dance-spaces", "Safer Dance Spaces", "/safer-dance-spaces/"], ["care-team", "Care Team", "/safer-dance-spaces/#care-team"],

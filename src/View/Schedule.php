@@ -32,12 +32,20 @@ final class Schedule
     {
         $links = static fn (array $ids) => self::join(\array_map(static fn ($id) => self::link("/about/#$id", $teachers[$id]), $ids));
 
-        return $links($session["teachers"]) . (empty($session["assistants"]) ? "" : ", assisted by " . $links($session["assistants"]));
+        return $links($session["teachers"])
+            . (empty($session["assistants"]) ? "" : ", assisted by " . $links($session["assistants"]))
+            . (empty($session["rotatingTeachers"]) ? "" : ", with " . $links($session["rotatingTeachers"]));
     }
 
     private static function portraits(array $session, array $teachers): void
     {
-        if ($people = \array_unique([...($session["teachers"] ?? []), ...($session["assistants"] ?? [])])) {
+        $people = \array_unique([
+            ...($session["teachers"] ?? []),
+            ...($session["assistants"] ?? []),
+            ...($session["rotatingTeachers"] ?? []),
+        ]);
+
+        if ($people = \array_filter($people, static fn ($id) => \is_file(__DIR__ . "/../../docs/assets/team/$id.webp"))) {
             ?>
     <figure class="portraits" aria-label="Teaching team">
         <?php foreach ($people as $id) { ?>

@@ -73,11 +73,16 @@
     "emma": "Emma",
     "giulia": "Giulia",
     "marco": "Marco",
+    "miguel": "Miguel",
     "patrick": "Patrick",
+    "pia": "Pia",
     "simon": "Simon",
     "vero": "Vero"
   },
   "courses": {
+    "dojo": {
+      "title": "Dojo"
+    },
     "lead-follow": {
       "title": "Everyone Leads, Everyone Follows"
     },

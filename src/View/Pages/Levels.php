@@ -141,6 +141,14 @@ final class Levels extends Page
       <p>Have completed Level 3, or be able to perform the following figures: Trava, Sacada, Xique xique, Paulista, and Bêbado.</p>
       <?php Schedule::sessions($this->programme, "course", "roots"); ?>
     </section>
+
+    <section id="dojo" class="class dojo">
+      <h2>Dojo</h2>
+      <p>Inspired by martial arts practice, Dojo brings dancers from Levels 2, 3 and 4 together. As you change partners, you take turns learning from more experienced dancers and sharing what you know.</p>
+      <h3>Prerequisites</h3>
+      <p>Dojo has the same prerequisites as <a href="#level-2">Level 2</a>.</p>
+      <?php Schedule::sessions($this->programme, "course", "dojo"); ?>
+    </section>
 <?php
     }
 
@@ -215,6 +223,17 @@ final class Levels extends Page
           "url": "https://conexao.be/levels/#roots",
           "name": "Roots",
           "description": "The roots offering is for dancers who want to go deeper into the roots side of forró.",
+          "provider": {"@type": "EducationalOrganization", "name": "Conexão", "url": "https://conexao.be/"}
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Course",
+          "url": "https://conexao.be/levels/#dojo",
+          "name": "Dojo",
+          "description": "A mixed-level class for Levels 2, 3 and 4, with partner rotation and peer learning.",
           "provider": {"@type": "EducationalOrganization", "name": "Conexão", "url": "https://conexao.be/"}
         }
       }

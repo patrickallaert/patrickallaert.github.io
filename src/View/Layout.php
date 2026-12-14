@@ -55,9 +55,9 @@ final class Layout
 <?php }
 
 ?>
-  <link rel="stylesheet" href="/assets/site.css?v=20261118">
+  <link rel="stylesheet" href="/assets/site.css?v=20261214-3">
 <?php if ($page->calendar) { ?>
-  <script defer src="/assets/calendar.js?v=20260907"></script>
+  <script defer src="/assets/calendar.js?v=20261214"></script>
 <?php }
 
 ?>
