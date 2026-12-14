@@ -85,7 +85,7 @@ final class TryForro extends Page
                         <div><dt>Time</dt><dd><?php echo Schedule::hours($time); ?></dd></div>
                         <div><dt>Venue</dt><dd><?php echo $venue !== null ? Schedule::link("/venues/#$venue", $this->programme["venues"][$venue]) : \htmlspecialchars($session["location"] ?? $event["location"]); ?></dd></div>
                         <?php if ($social !== null) { ?>
-                          <div><dt>Social</dt><dd><?php echo Schedule::hours($social["timeOverrides"][$date] ?? $social["time"]); ?> · <a href="/events/#praticas">Forró social</a></dd></div>
+                          <div><dt>Social</dt><dd><?php echo Schedule::hours($social["timeOverrides"][$date] ?? $social["time"]); ?> · <a href="/events/#praticas">Forró práticas</a></dd></div>
                         <?php } ?>
                       </dl>
                       <?php if ($option !== null) { ?>
