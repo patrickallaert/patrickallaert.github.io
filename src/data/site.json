@@ -1,5 +1,5 @@
 {
-  "featuredEvent": "world-cafe",
+  "featuredEvent": null,
   "freeIntros": [
     { "date": "2027-01-04", "time": "20:45-21:45", "location": "Dojo du Brochet or GC Ten Noey (venue to be confirmed)" },
     { "date": "2027-01-06", "time": "19:00-20:00", "venue": "dublin" },

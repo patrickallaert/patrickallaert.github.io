@@ -101,11 +101,6 @@ final class Events extends Page
       <h2>Special activities at Salle Dublin</h2>
       <p>On these Sundays, an activity or workshop is planned from 18:00 to 19:00, before the usual prática.</p>
       <div>
-        <article id="worlds-cafe">
-          <p><time datetime="2026-11-22">Sunday 22 November 2026</time> · 18:00–19:00</p>
-          <h3>Worlds Café</h3>
-          <p>The relationship between forró and social &amp; political life.</p>
-        </article>
         <article>
           <p><time datetime="2027-01-24">Sunday 24 January 2027</time> · 18:00–19:00</p>
           <h3>Guest workshop with Alessandra</h3>
@@ -118,6 +113,7 @@ final class Events extends Page
         </article>
       </div>
       <p><a href="/venues/#dublin">Find Salle Dublin</a>. Further details will be published here once confirmed.</p>
+      <p id="worlds-cafe"><strong>Past activity:</strong> Worlds Café, <time datetime="2026-11-22">22 November 2026</time>. The relationship between forró and social &amp; political life.</p>
     </section>
 
     <section id="summer-guinguettes" aria-labelledby="summer-guinguettes-title">
