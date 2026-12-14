@@ -1,4 +1,18 @@
-# Workshop registration reference
+# Google Forms integration
+
+## Free initiations and trial classes
+
+On `/try-forro/`, the dates come from the programme. The Google Form's
+exact labels and checkbox field ID live in `src/View/Pages/TryForro.php`.
+Update both when the form's options change. A session is selectable only
+when its date, venue and time match a configured option.
+
+The site preselects dates but does not submit the registration. The
+form loads on request on desktop; mobile and no-JavaScript browsers
+open the same selection directly in Google Forms. Remove expired options
+from Google Forms too, since its public link works independently of the site.
+
+## Workshop registration reference
 
 The Camila Alves event used workshop and role selectors, a price summary, and
 a prefilled Google Form. The complete implementation is preserved in commit
