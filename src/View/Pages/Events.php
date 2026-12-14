@@ -27,7 +27,7 @@ final class Events extends Page
       <h1>Forró <strong>Events</strong></h1>
       <p>There are lots of opportunities to practice your forró skills, not to mention getting to know the lovely forró community.</p>
       <p>Conexão’s regular event rhythm is built around práticas and initiations, with occasional feedback weeks, workshops, and summer formats on top.</p>
-      <p class="intro-action"><a href="/try-forro/">Free intro and Level 1 trial classes in January 2027</a></p>
+      <p class="intro-action"><a href="/try-forro/">Free initiations and Level 1 trials in December and January</a></p>
       <figure>
         <img src="/assets/la-cellule.webp" alt="People dancing together during a Conexão forró event" width="1200" height="1200">
         <figcaption>
@@ -67,6 +67,7 @@ final class Events extends Page
     <section id="praticas">
       <h2>Forró Práticas</h2>
       <p>Join us for weekly forró práticas on Sundays and Wednesdays: an opportunity to dance, practice, and reconnect.</p>
+      <p>On <a href="/try-forro/#free-sessions">free initiation dates</a>, check the calendar for the social’s start time.</p>
       <ul>
         <li>No partner needed.</li>
         <li>No registration required.</li>

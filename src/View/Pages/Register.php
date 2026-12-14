@@ -21,7 +21,7 @@ final class Register extends Page
       <h1>Class <strong>Registration</strong></h1>
       <p><strong>Registration is currently closed.</strong> We look forward to welcoming you for a future trimester.</p>
       <aside class="free-intro-promotion" aria-label="Free intro and trial classes">
-        <p><strong>New to forró?</strong> Free intro and Level 1 trial classes take place in January 2027. Regular classes resume on 11 January; registration for the new trimester is not open yet.</p>
+        <p><strong>New to forró?</strong> Free initiations and Level 1 trials take place in December and January. Regular classes resume on 11 January; registration for the new trimester is not open yet.</p>
         <a href="/try-forro/">Upcoming free sessions</a>
       </aside>
       <ol aria-label="Plan your next classes">

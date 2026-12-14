@@ -1,14 +1,12 @@
 {
   "featuredEvent": null,
   "freeIntros": [
-    { "date": "2027-01-04", "time": "20:45-21:45", "location": "Dojo du Brochet or GC Ten Noey (venue to be confirmed)" },
-    { "date": "2027-01-06", "time": "19:00-20:00", "venue": "dublin" },
-    { "date": "2027-01-07", "time": "19:00-20:00", "venue": "brochet" },
-    { "date": "2027-01-10", "time": "19:00-20:00", "venue": "dublin" },
-    { "date": "2027-01-11", "time": "20:45-22:00", "venue": "ten-noey", "course": "level-1" },
+    { "date": "2026-12-16", "time": "19:00-20:00", "venue": "dublin", "followedBy": "wednesday-pratica" },
+    { "date": "2027-01-04", "time": "19:30-20:45", "venue": "brochet", "course": "level-1" },
+    { "date": "2027-01-06", "time": "19:00-20:00", "venue": "dublin", "followedBy": "wednesday-pratica" },
+    { "date": "2027-01-07", "time": "19:00-20:15", "venue": "brochet", "course": "level-1" },
+    { "date": "2027-01-10", "time": "19:00-20:00", "venue": "dublin", "followedBy": "sunday-pratica" },
     { "date": "2027-01-14", "time": "19:00-20:15", "venue": "brochet", "course": "level-1" },
-    { "date": "2027-01-17", "time": "19:00-20:00", "venue": "dublin" },
-    { "date": "2027-01-18", "time": "20:45-22:00", "venue": "ten-noey", "course": "level-1" },
     { "date": "2027-01-21", "time": "19:00-20:15", "venue": "brochet", "course": "level-1" },
     {
       "date": "2026-09-02",
@@ -199,6 +197,7 @@
       "course": "pratica",
       "venue": "dublin",
       "time": "19:00-22:00",
+      "timeOverrides": { "2027-01-10": "20:00-22:00" },
       "recurrence": {
         "starts": "2026-09-20",
         "ends": "2027-06-27",
@@ -210,6 +209,7 @@
       "course": "pratica",
       "venue": "dublin",
       "time": "20:15-22:30",
+      "timeOverrides": { "2026-12-16": "20:00-22:30", "2027-01-06": "20:00-22:30" },
       "note": "Open practice · No registration required",
       "recurrence": {
         "starts": "2026-09-23",
@@ -219,7 +219,26 @@
   },
   "trimesters": [
     {
+      "id": "2027-01",
+      "title": "January-March 2027",
+      "starts": "2027-01-11",
+      "ends": "2027-03-25",
+      "summary": "11 weeks of classes",
+      "noClassDates": [],
+      "schedule": [
+        { "day": "monday", "venue": "brochet", "time": "19:30-20:45", "course": "roots", "teachers": ["simon", "vero"] },
+        { "day": "monday", "venue": "brochet", "time": "20:45-22:00", "course": "dojo", "teachers": ["simon"], "rotatingTeachers": ["vero", "giulia", "andres"] },
+        { "day": "tuesday", "venue": "malibran", "time": "19:00-20:15", "course": "level-4", "teachers": ["simon", "marco"] },
+        { "day": "tuesday", "venue": "malibran", "time": "20:45-22:00", "course": "level-3", "teachers": ["simon", "marco"] },
+        { "day": "wednesday", "venue": "dublin", "time": "19:00-20:15", "course": "level-3", "teachers": ["vero", "giulia"] },
+        { "event": "wednesday-pratica" },
+        { "day": "thursday", "venue": "brochet", "time": "19:00-20:15", "course": "level-1", "teachers": ["simon"], "rotatingTeachers": ["pia", "miguel"] },
+        { "day": "thursday", "venue": "brochet", "time": "20:45-22:00", "course": "level-2", "teachers": ["simon"], "rotatingTeachers": ["pia", "miguel"] }
+      ]
+    },
+    {
       "id": "2026-09",
+      "archived": true,
       "title": "September-December 2026",
       "starts": "2026-09-21",
       "ends": "2026-12-10",

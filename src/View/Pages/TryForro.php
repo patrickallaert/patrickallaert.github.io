@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Conexao\View\Pages;
 
 use Conexao\View\Page;
+use Conexao\View\Schedule;
 
 final class TryForro extends Page
 {
@@ -13,8 +14,15 @@ final class TryForro extends Page
     public string $path = "/try-forro/";
     public string $bodyId = "try-forro";
 
+    public function __construct(private array $programme)
+    {
+    }
+
     public function __invoke(): void
     {
+        $today = new \DateTimeImmutable("today", new \DateTimeZone("Europe/Brussels"));
+        $sessions = \array_filter($this->programme["freeIntros"], static fn ($session) => $session["date"] >= $today->format("Y-m-d"));
+        \usort($sessions, static fn ($a, $b) => [$a["date"], $a["time"] ?? ""] <=> [$b["date"], $b["time"] ?? ""]);
         ?>
     <section id="intro">
       <h1>Try <strong>forró</strong> for free</h1>
@@ -30,96 +38,50 @@ final class TryForro extends Page
     </section>
 
     <section id="free-sessions" aria-labelledby="free-sessions-title">
-      <h2 id="free-sessions-title">Free sessions in January 2027</h2>
-      <p>Join a one-hour intro class, or try a regular Level 1 class for free during the first two weeks of the new trimester. Classes resume on <time datetime="2027-01-11">11 January 2027</time>.</p>
-      <p>No partner or previous dance experience is needed.</p>
-      <div class="free-intro-sessions">
-        <article id="january-4">
-          <p class="session-type">Free intro class</p>
-          <h3><time datetime="2027-01-04">Monday 4 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="20:45">20:45</time>–<time datetime="21:45">21:45</time></dd></div>
-            <div><dt>Venue</dt><dd>Dojo du Brochet or GC Ten Noey: venue to be confirmed</dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-        <article id="january-6">
-          <p class="session-type">Free intro class</p>
-          <h3><time datetime="2027-01-06">Wednesday 6 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="19:00">19:00</time>–<time datetime="20:00">20:00</time></dd></div>
-            <div><dt>Venue</dt><dd><a href="/venues/#dublin">Salle Dublin</a></dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-        <article id="january-7">
-          <p class="session-type">Free intro class</p>
-          <h3><time datetime="2027-01-07">Thursday 7 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="19:00">19:00</time>–<time datetime="20:00">20:00</time></dd></div>
-            <div><dt>Venue</dt><dd><a href="/venues/#brochet">Dojo du Brochet</a></dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-        <article id="january-10">
-          <p class="session-type">Free intro class</p>
-          <h3><time datetime="2027-01-10">Sunday 10 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="19:00">19:00</time>–<time datetime="20:00">20:00</time></dd></div>
-            <div><dt>Venue</dt><dd><a href="/venues/#dublin">Salle Dublin</a></dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-        <article id="january-11">
-          <p class="session-type">Free Level 1 trial</p>
-          <h3><time datetime="2027-01-11">Monday 11 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="20:45">20:45</time>–<time datetime="22:00">22:00</time></dd></div>
-            <div><dt>Venue</dt><dd><a href="/venues/#ten-noey">GC Ten Noey</a></dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-        <article id="january-14">
-          <p class="session-type">Free Level 1 trial</p>
-          <h3><time datetime="2027-01-14">Thursday 14 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="19:00">19:00</time>–<time datetime="20:15">20:15</time></dd></div>
-            <div><dt>Venue</dt><dd><a href="/venues/#brochet">Dojo du Brochet</a></dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-        <article id="january-17">
-          <p class="session-type">Free intro class</p>
-          <h3><time datetime="2027-01-17">Sunday 17 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="19:00">19:00</time>–<time datetime="20:00">20:00</time></dd></div>
-            <div><dt>Venue</dt><dd><a href="/venues/#dublin">Salle Dublin</a></dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-        <article id="january-18">
-          <p class="session-type">Free Level 1 trial</p>
-          <h3><time datetime="2027-01-18">Monday 18 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="20:45">20:45</time>–<time datetime="22:00">22:00</time></dd></div>
-            <div><dt>Venue</dt><dd><a href="/venues/#ten-noey">GC Ten Noey</a></dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-        <article id="january-21">
-          <p class="session-type">Free Level 1 trial</p>
-          <h3><time datetime="2027-01-21">Thursday 21 January 2027</time></h3>
-          <dl class="session-facts">
-            <div><dt>Time</dt><dd><time datetime="19:00">19:00</time>–<time datetime="20:15">20:15</time></dd></div>
-            <div><dt>Venue</dt><dd><a href="/venues/#brochet">Dojo du Brochet</a></dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </article>
-      </div>
-      <div class="free-intro-registration">
-        <h3>Registration information</h3>
-        <p>Registration details for these free sessions will be announced here later.</p>
-      </div>
+      <h2 id="free-sessions-title">Free sessions</h2>
+      <?php if (!$sessions) { ?>
+        <p>No free sessions are currently scheduled. Check back for future dates.</p>
+      <?php } else { ?>
+        <p>No partner or previous dance experience is needed.</p>
+        <?php foreach ([
+            ["Free Forró Initiations", "Our teachers introduce you to forró, then you can stay for a few dances at the social."],
+            ["Free Forró Trial Classes", "Try a Level 1 class with the teaching team. The first two Thursday classes of the trimester are also free to try."],
+        ] as $trial => [$heading, $description]) {
+            $group = \array_filter($sessions, static fn ($session) => isset($session["course"]) === (bool)$trial);
+            if (!$group) {
+                continue;
+            }
+
+            ?>
+            <section aria-labelledby="free-sessions-<?php echo $trial; ?>">
+              <h3 id="free-sessions-<?php echo $trial; ?>"><?php echo \htmlspecialchars($heading); ?></h3>
+              <p><?php echo \htmlspecialchars($description); ?></p>
+              <div class="free-intro-sessions">
+                <?php foreach ($group as $session) {
+                    $date = $session["date"];
+                    $event = $this->programme["events"][$session["event"] ?? ""] ?? [];
+                    $venue = $session["venue"] ?? $event["venue"] ?? null;
+                    $social = $this->programme["events"][$session["followedBy"] ?? ""] ?? null;
+                    ?>
+                    <article>
+                      <h4><time datetime="<?php echo $date; ?>"><?php echo (new \DateTimeImmutable($date))->format("l j F Y"); ?></time></h4>
+                      <dl class="session-facts">
+                        <div><dt>Time</dt><dd><?php echo Schedule::hours($session["time"] ?? $event["time"]); ?></dd></div>
+                        <div><dt>Venue</dt><dd><?php echo $venue !== null ? Schedule::link("/venues/#$venue", $this->programme["venues"][$venue]) : \htmlspecialchars($session["location"] ?? $event["location"]); ?></dd></div>
+                        <?php if ($social !== null) { ?>
+                          <div><dt>Social</dt><dd><?php echo Schedule::hours($social["timeOverrides"][$date] ?? $social["time"]); ?> · <a href="/events/#praticas">Forró social</a></dd></div>
+                        <?php } ?>
+                      </dl>
+                    </article>
+                <?php } ?>
+              </div>
+            </section>
+        <?php } ?>
+        <div class="free-intro-registration">
+          <h3>Registration information</h3>
+          <p>Registration details for these free sessions will be announced here later.</p>
+        </div>
+      <?php } ?>
       <p><a href="https://share-eu1.hsforms.com/1gp2kLtL2QOCK_PpFZkqouweumu4" rel="noopener noreferrer" target="_blank">Subscribe to our newsletter</a> to hear about upcoming sessions, or <a href="mailto:info@conexao.be">contact us</a> if you have a question.</p>
     </section>
 <?php

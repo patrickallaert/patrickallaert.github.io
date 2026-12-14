@@ -60,7 +60,7 @@ final class Homepage extends Page
       <h2 id="start-here-title">New to forró?</h2>
       <p>Start with Level 1. You do not need a partner or previous dance experience, and classes are taught in English.</p>
       <ul aria-label="Suggested next steps">
-        <li><a href="/try-forro/">Free intro and trial classes in January 2027</a></li>
+        <li><a href="/try-forro/">Free initiations and Level 1 trials in December and January</a></li>
         <li><a href="/levels/#level-1-scheduled-classes">See scheduled Level 1 classes</a></li>
         <li><a href="/levels/#level-1">Read about Level 1</a></li>
         <li><a href="/register/">Register</a></li>

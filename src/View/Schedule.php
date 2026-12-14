@@ -65,6 +65,10 @@ final class Schedule
         $sessions = [];
 
         foreach ($data["trimesters"] as $term) {
+            if ($term["archived"] ?? false) {
+                continue;
+            }
+
             foreach ($term["schedule"] as $session) {
                 if ($session[$by] === $key) {
                     $sessions[] = [$term, $session];
@@ -76,7 +80,7 @@ final class Schedule
         $groups = [$sessions];
 
         if ($byVenue) {
-            $courseOrder = \array_flip(["level-1", "level-2", "level-3", "level-4", "lead-follow", "roots", "pratica"]);
+            $courseOrder = \array_flip(["level-1", "level-2", "level-3", "level-4", "lead-follow", "roots", "dojo", "pratica"]);
             \usort($sessions, static fn ($a, $b) => [
                 \array_search($a[1]["day"], Programme::days, true), $a[1]["time"], $courseOrder[$a[1]["course"]] ?? \PHP_INT_MAX,
             ] <=> [
@@ -174,6 +178,10 @@ final class Schedule
     public static function timetable(array $data): void
     {
         foreach ($data["trimesters"] as $term) {
+            if ($term["archived"] ?? false) {
+                continue;
+            }
+
             $days = [];
 
             foreach ($term["schedule"] as $session) {

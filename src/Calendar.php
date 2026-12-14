@@ -82,7 +82,7 @@ final class Calendar
                 $events[] = self::timed(
                     $intro ? "Free forró intro class" : ($event["title"] ?? Programme::course($data, $event["course"])["title"]),
                     $date,
-                    $intro["time"] ?? $event["time"],
+                    $intro["time"] ?? $event["timeOverrides"][$date] ?? $event["time"],
                     $intro ? "/try-forro/" : ($event["url"] ?? Programme::courseUrl($event["course"])),
                     [$event["category"]],
                     self::venue($data, $intro ?? $event),
@@ -96,7 +96,7 @@ final class Calendar
                 $events[] = self::timed(
                     $course ? "Level 1 · Free trial class" : "Free forró intro class",
                     $trial["date"], $trial["time"], "/try-forro/",
-                    $course ? ["classes", "initiations"] : ["initiations"], self::venue($data, $trial), $course,
+                    ["initiations"], self::venue($data, $trial), $course,
                 );
             }
         }

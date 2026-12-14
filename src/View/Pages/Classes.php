@@ -44,7 +44,7 @@ final class Classes extends Page
       <h2 id="beginner-title">New to forró?</h2>
       <p>Start with Level 1. In the timetable below, look for the entries named Level 1; no partner or previous experience is needed.</p>
       <ul aria-label="Suggested next steps">
-        <li>Classes resume on 11 January 2027. <a href="/try-forro/">Free intro and Level 1 trial classes in January</a></li>
+        <li>Classes resume on 11 January 2027. <a href="/try-forro/">Free initiations and Level 1 trials in December and January</a></li>
         <li><a href="/levels/#level-1">Read about Level 1</a></li>
         <li><a href="/register/">Register</a></li>
         <li><a href="mailto:info@conexao.be">Ask us</a></li>
