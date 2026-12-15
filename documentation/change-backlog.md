@@ -137,11 +137,11 @@ Acceptance criteria:
 - The terminology feels respectful and precise.
 - The same pricing pattern can be reused on Register if needed.
 
-### 5. Forro Pratica Distinction
+### 5. Forró Social Distinction
 
 Priority: medium
 
-The Wednesday Forro Pratica should be visually distinct from classes while still clearly connected to the preceding Wednesday class.
+The Wednesday Forró Social should be visually distinct from classes while still clearly connected to the preceding Wednesday class.
 
 Possible treatment:
 

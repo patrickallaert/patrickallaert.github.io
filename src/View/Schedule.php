@@ -80,7 +80,7 @@ final class Schedule
         $groups = [$sessions];
 
         if ($byVenue) {
-            $courseOrder = \array_flip(["level-1", "level-2", "level-3", "level-4", "lead-follow", "roots", "dojo", "pratica"]);
+            $courseOrder = \array_flip(["level-1", "level-2", "level-3", "level-4", "lead-follow", "roots", "dojo", "social"]);
             \usort($sessions, static fn ($a, $b) => [
                 \array_search($a[1]["day"], Programme::days, true), $a[1]["time"], $courseOrder[$a[1]["course"]] ?? \PHP_INT_MAX,
             ] <=> [

@@ -25,7 +25,7 @@ final class Classes extends Page
     <section id="intro">
       <h1>Class <strong>Programme</strong></h1>
       <p>Weekly Forró classes in Brussels, organised across three trimesters each year. All classes are taught in English.</p>
-      <p>Use this page to compare the weekly programme. For exact dates, cancellations, práticas, and special events, <a href="/events/#calendar">view the calendar</a>.</p>
+      <p>Use this page to compare the weekly programme. For exact dates, cancellations, forró socials, and special events, <a href="/events/#calendar">view the calendar</a>.</p>
       <ul aria-label="Trimester rhythm">
         <li><strong>January-March</strong><span>Winter trimester</span></li>
         <li><strong>April-June</strong><span>Spring trimester</span></li>

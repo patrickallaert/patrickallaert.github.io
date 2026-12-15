@@ -49,7 +49,7 @@ class. They are not part of the programme data or propagated automatically.
 The unlisted `/links/` page is generated for the communication team. Keep it
 out of navigation and `sitemap.xml`; its QR codes always use production URLs.
 
-Guest-event pages, prices, registration forms, prática summaries, and archive
+Guest-event pages, prices, registration forms, social summaries, and archive
 cards are edited directly in `docs/events/`. Keep only their calendar or
 featured-event metadata in `site.json`. Every guest-event page with workshops
 must expose its programme as `<section id="programme">`.

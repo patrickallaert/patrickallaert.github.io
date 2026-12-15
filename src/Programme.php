@@ -47,7 +47,7 @@ final class Programme
 
     public static function courseUrl(string $id): string
     {
-        return $id === "pratica" ? "/events/#praticas" : "/levels/#$id";
+        return $id === "social" ? "/events/#socials" : "/levels/#$id";
     }
 
     public static function exclusions(array $term, string $day): array

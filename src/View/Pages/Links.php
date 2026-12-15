@@ -42,7 +42,7 @@ final class Links extends Page
             ]],
             "direct-links" => ["Direct links", [
                 ["try-forro", "Try forró for free", "/try-forro/"], ["calendar", "Classes and events calendar", "/events/#calendar"],
-                ["praticas", "Forró práticas", "/events/#praticas"], ["prices", "Prices", "/register/#prices"],
+                ["socials", "Forró Socials", "/events/#socials"], ["prices", "Prices", "/register/#prices"],
             ]],
             ...($upcoming ? ["upcoming-events" => ["Upcoming events", $upcoming]] : []),
             "course-levels" => ["Course levels", \array_map(

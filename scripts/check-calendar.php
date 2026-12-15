@@ -30,11 +30,11 @@ foreach ([
     "2027-01-13" => ["20:15", "22:30"],
     "2027-01-17" => ["19:00", "22:00"],
 ] as $date => [$start, $end]) {
-    $socials = \array_values(\array_filter($events, static fn ($event) => \str_starts_with($event["start"], $date) && $event["url"] === "/events/#praticas"));
+    $socials = \array_values(\array_filter($events, static fn ($event) => \str_starts_with($event["start"], $date) && $event["url"] === "/events/#socials"));
     assert(\count($socials) === 1 && $socials[0]["start"] === "{$date}T$start:00" && $socials[0]["end"] === "{$date}T$end:00");
 }
 
-assert(!\array_any($events, static fn ($event) => $event["url"] === "/events/#praticas"
+assert(!\array_any($events, static fn ($event) => $event["url"] === "/events/#socials"
     && \in_array(\substr($event["start"], 0, 10), ["2026-12-23", "2026-12-27", "2026-12-30"], true)));
 
 $classes = \array_values(\array_filter($events, static fn ($event) =>

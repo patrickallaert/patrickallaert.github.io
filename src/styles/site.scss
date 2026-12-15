@@ -107,7 +107,7 @@ textarea {
   --course-lead-follow: var(--guava);
   --course-roots: #8a7442;
   --course-dojo: #923b2f;
-  --course-practice: var(--sage);
+  --course-social: var(--sage);
 }
 
 :focus-visible {
@@ -1536,8 +1536,8 @@ body:is(#classes, #levels, #venues) {
       --course-accent: var(--course-dojo);
     }
 
-    &.pratica {
-      --course-accent: var(--course-practice);
+    &.social {
+      --course-accent: var(--course-social);
     }
   }
 
@@ -1826,7 +1826,7 @@ body#venues main > section:not(#intro) > section[aria-labelledby$="-scheduled-cl
     letter-spacing: 0.05em;
   }
 
-  article.pratica {
+  article.social {
     background: color-mix(in srgb, var(--course-accent) 10%, #ffffff);
     border-color: color-mix(in srgb, var(--course-accent) 44%, rgba(181, 196, 192, 0.6));
     border-style: dashed;
@@ -1915,7 +1915,7 @@ body#venues main > section:not(#intro) > section[aria-labelledby$="-scheduled-cl
       color: var(--ink);
     }
 
-    &.pratica {
+    &.social {
       border-left-color: currentcolor;
     }
 
@@ -2294,7 +2294,7 @@ body#try-forro {
 }
 
 body#events {
-  #praticas {
+  #socials {
     .details {
       display: grid;
       gap: 0.85rem 1.5rem;

@@ -104,7 +104,7 @@ SCSS block. Use `&` for states and pseudo-classes.
 Keep a semantic class when the HTML structure alone is not a sufficiently
 stable styling contract. Classes describe content, roles, or states rather than
 visual appearance. Do not repeat the parent context in descendant class names:
-for example, use `#praticas .details`, not `.pratica-details`. When a modifier
+for example, use `#socials .details`, not `.social-details`. When a modifier
 class is necessary, use a separate class such as `.component.state`, not a BEM
 name such as `.component--state`. Structural selectors such as `:first-child`
 may express priority when content order is a stable part of the document.

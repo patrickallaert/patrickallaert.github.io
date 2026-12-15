@@ -10,7 +10,7 @@ use Conexao\View\Page;
 final class Events extends Page
 {
     public string $title = "Forró Calendar & Events in Brussels | Conexão";
-    public string $description = "Browse Conexão classes, práticas, workshops, initiations, and community events by date in Brussels.";
+    public string $description = "Browse Conexão classes, forró socials, workshops, initiations, and community events by date in Brussels.";
     public string $path = "/events/";
     public string $bodyId = "events";
     public ?string $active = "/events/";
@@ -26,13 +26,13 @@ final class Events extends Page
     <section id="intro">
       <h1>Forró <strong>Events</strong></h1>
       <p>There are lots of opportunities to practice your forró skills, not to mention getting to know the lovely forró community.</p>
-      <p>Conexão’s regular event rhythm is built around práticas and initiations, with occasional feedback weeks, workshops, and summer formats on top.</p>
+      <p>Conexão’s regular event rhythm is built around forró socials and initiations, with occasional feedback weeks, workshops, and summer formats on top.</p>
       <p class="intro-action"><a href="/try-forro/">Free initiations and Level 1 trials in December and January</a></p>
       <figure>
         <img src="/assets/la-cellule.webp" alt="People dancing together during a Conexão forró event" width="1200" height="1200">
         <figcaption>
           <span>Practice & community</span>
-          <strong>Follow the práticas, initiations, and shared dance moments around Conexão.</strong>
+          <strong>Follow the socials, initiations, and shared dance moments around Conexão.</strong>
         </figcaption>
       </figure>
     </section>
@@ -41,11 +41,11 @@ final class Events extends Page
 
     <section id="calendar" aria-labelledby="calendar-title">
       <h2 id="calendar-title">Classes &amp; Events Calendar</h2>
-      <p>Browse exact dates for classes, practice and social dancing, workshops, community gatherings, and free introductions.</p>
+      <p>Browse exact dates for classes, forró socials, workshops, community gatherings, and free introductions.</p>
       <fieldset class="calendar-filters">
         <legend>Show</legend>
         <label class="classes"><input type="checkbox" value="classes" checked> Classes</label>
-        <label class="social-dancing"><input type="checkbox" value="social-dancing" checked> Practice &amp; social dancing</label>
+        <label class="social-dancing"><input type="checkbox" value="social-dancing" checked> Forró socials</label>
         <label class="workshops"><input type="checkbox" value="workshops" checked> Workshops</label>
         <label class="community"><input type="checkbox" value="community" checked> Community gatherings</label>
         <label class="initiations"><input type="checkbox" value="initiations" checked> Free intros &amp; trials</label>
@@ -64,11 +64,11 @@ final class Events extends Page
       <figcaption>Kamand Kojouri</figcaption>
     </figure>
 
-    <section id="praticas">
-      <h2>Forró Práticas</h2>
-      <p>Join us for weekly forró práticas on Sundays and Wednesdays: an opportunity to dance, practice, and reconnect.</p>
+    <section id="socials">
+      <h2>Forró Socials</h2>
+      <p>Join us for weekly forró socials on Sundays and Wednesdays: an opportunity to dance, practice, and reconnect.</p>
       <p>On <a href="/try-forro/#free-sessions">free initiation dates</a>, check the calendar for the social’s start time.</p>
-      <p>On <time datetime="2026-12-20">20 December</time>, <a href="/events/2026-12-forro-natalino/">Forró Natalino</a> replaces the regular Sunday prática.</p>
+      <p>On <time datetime="2026-12-20">20 December</time>, <a href="/events/2026-12-forro-natalino/">Forró Natalino</a> replaces the regular Sunday social.</p>
       <ul>
         <li>No partner needed.</li>
         <li>No registration required.</li>
@@ -94,14 +94,14 @@ final class Events extends Page
         </dl>
 
         <p><strong>Venue:</strong> <a href="/venues/#dublin">Salle Dublin</a></p>
-        <p><strong>Regular prática contribution:</strong> voluntary contribution of €3-4</p>
+        <p><strong>Regular social contribution:</strong> voluntary contribution of €3-4</p>
         <p>If you have questions, you can write to <a href="mailto:info@conexao.be">info@conexao.be</a>.</p>
       </div>
     </section>
 
     <section id="special-activities">
       <h2>Special activities at Salle Dublin</h2>
-      <p>On these Sundays, an activity or workshop is planned from 18:00 to 19:00, before the usual prática.</p>
+      <p>On these Sundays, an activity or workshop is planned from 18:00 to 19:00, before the usual forró social.</p>
       <div>
         <article>
           <p><time datetime="2027-01-24">Sunday 24 January 2027</time> · 18:00–19:00</p>
