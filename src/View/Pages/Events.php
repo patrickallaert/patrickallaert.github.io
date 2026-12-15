@@ -31,7 +31,7 @@ final class Events extends Page
       <figure>
         <img src="/assets/la-cellule.webp" alt="People dancing together during a Conexão forró event" width="1200" height="1200">
         <figcaption>
-          <span>Practice & community</span>
+          <span>Practice &amp; community</span>
           <strong>Follow the socials, initiations, and shared dance moments around Conexão.</strong>
         </figcaption>
       </figure>

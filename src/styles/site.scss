@@ -1366,7 +1366,10 @@ body#about {
       justify-self: start;
       width: min(100%, 9rem);
     }
+  }
 
+  #team,
+  #helpers {
     h3 {
       display: flex;
       flex-wrap: wrap;
@@ -1385,7 +1388,7 @@ body#about {
       text-wrap: pretty;
     }
 
-    > .team-intro {
+    > p {
       width: min(100%, 62rem);
       max-width: none;
       padding-left: 1rem;
@@ -3018,10 +3021,12 @@ body#links {
   }
 
   body#about {
-    #team > div {
+    :is(#team, #helpers) > div {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       align-items: start;
+    }
 
+    #team > div {
       > article {
         grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr);
         row-gap: 0.6rem;

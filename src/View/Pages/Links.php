@@ -56,7 +56,7 @@ final class Links extends Page
             "venues" => ["Venues", \array_map(
                 static fn ($id, $title) => [null, $title, "/venues/#$id"], \array_keys($data["venues"]), $data["venues"],
             )],
-            "team-profiles" => ["Team profiles", \array_map(
+            "team-profiles" => ["Team members", \array_map(
                 static fn ($id, $title) => [null, $title, "/about/#$id"], \array_keys($data["teachers"]), $data["teachers"],
             )],
         ];

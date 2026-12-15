@@ -8,7 +8,7 @@ that cannot be derived safely.
 
 - `trimesters` contains every programme to publish, in display order. An `archived` trimester stays in the calendar but is omitted from the current timetables.
 - `noClassDates` lists dates on which every class scheduled that day is cancelled.
-- `schedule` contains the recurring class slots for a trimester. `rotatingTeachers` lists team members who rotate without assigning dates.
+- `schedule` contains the recurring class slots for a trimester. `rotatingTeachers` lists teachers who rotate without assigning dates. `helpers` lists the alternative helpers for a slot, without assigning dates.
 - `events` contains only the information needed by the calendar, shared programme pages, or featured-event promotion. Event-page content is edited directly in `docs/`.
 - `freeIntros` feeds the calendar and the upcoming free-session list. An `event` reuses a recurring event; a `course` identifies a free trial, which is merged with the regular class when the date and group match. `followedBy` points to a social; an event's `timeOverrides` supplies its exceptional hours by date.
 - `featuredEvent` identifies the entry in `events` promoted across the site. The shared PHP layout renders the banner, and Home and Events render their promotional blocks from the same selection. Set it to `null` to remove all promotion without an asset build. Promotional links always lead to the event page, never directly to its registration form.

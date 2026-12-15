@@ -34,7 +34,11 @@ final class Schedule
 
         return $links($session["teachers"])
             . (empty($session["assistants"]) ? "" : ", assisted by " . $links($session["assistants"]))
-            . (empty($session["rotatingTeachers"]) ? "" : ", with " . $links($session["rotatingTeachers"]));
+            . (empty($session["rotatingTeachers"]) ? "" : ", with " . $links($session["rotatingTeachers"]))
+            . (empty($session["helpers"]) ? "" : ", with help from " . \implode(" or ", \array_map(
+                static fn ($id) => self::link("/about/#$id", $teachers[$id]),
+                $session["helpers"],
+            )));
     }
 
     private static function portraits(array $session, array $teachers): void
