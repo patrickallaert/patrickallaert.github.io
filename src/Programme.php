@@ -50,6 +50,11 @@ final class Programme
         return $id === "social" ? "/events/#socials" : "/levels/#$id";
     }
 
+    public static function groupId(array $term, array $session): string
+    {
+        return \implode("-", [$term["id"], $session["day"], $session["venue"], $session["course"], \str_replace(":", "", \explode("-", $session["time"])[0])]);
+    }
+
     public static function exclusions(array $term, string $day): array
     {
         return \array_filter($term["noClassDates"], static fn ($date) => self::days[(new \DateTimeImmutable($date))->format("w")] === $day);

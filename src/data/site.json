@@ -235,10 +235,11 @@
   "trimesters": [
     {
       "id": "2027-01",
+      "registrationOpen": true,
       "title": "January-March 2027",
       "starts": "2027-01-11",
       "ends": "2027-03-25",
-      "summary": "11 weeks of classes",
+      "summary": "10 weeks of classes and one personalised feedback week, with no break",
       "noClassDates": [],
       "schedule": [
         { "day": "monday", "venue": "brochet", "time": "19:30-20:45", "course": "roots", "teachers": ["simon", "vero"] },

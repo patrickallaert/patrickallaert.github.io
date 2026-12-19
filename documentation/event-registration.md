@@ -1,5 +1,57 @@
 # Google Forms integration
 
+## Weekly classes
+
+The January–March 2027 form is linked from `/register/`. Set
+`registrationOpen` on the trimester in `src/data/site.json` to open or
+close registration and its timetable links together. Keep only one
+trimester open, and stop accepting responses in Google Forms when closing.
+
+The team handles capacity, waiting lists, confirmations and payments
+manually. To mark a group as waitlisted, update its label in both the
+`Class` and `Second class` questions in Google Forms and set
+`registrationLabel` on that schedule slot in `src/data/site.json` to
+the exact same label. If only one role is waitlisted, include the role
+in the label. Remove the override when reverting to the original label.
+This only changes the registration label and the prefilled answer; the
+timetable title and registration link stay the same. Verify the
+`entry.*` IDs and both prefilled class choices after editing the form.
+
+The bank details in the registration view must match the payment
+instructions from the team. The optional EPC QR uses the same
+amount as the site summary, not the submitted Google Forms response.
+
+### Public Google Form changes for the payment workflow
+
+Apply these in the Google Forms editor before publishing the site changes.
+Keep the current questions and response sheet unchanged. Only rename
+class choices when needed, as described above.
+
+Add this to the form description before the questions:
+
+> To change your classes, role or registration option, go back to
+> https://conexao.be/register/ before submitting.
+
+Replace the existing payment note in the final section with:
+
+> You can pay once you submit the form. If any of your selected classes is
+> marked WAITING LIST for your dance role, please do not pay yet. We will
+> contact you if a place becomes available. Your place is confirmed once
+> we receive your payment.
+
+Under **Settings > Presentation > Confirmation message**, use:
+
+> Thanks for registering! We’re looking forward to dancing with you.
+>
+> If any of your selected classes is marked WAITING LIST for your dance
+> role, please do not pay yet. We will contact you if a place becomes
+> available.
+>
+> Otherwise, please make your bank transfer. See the bank details at
+> https://conexao.be/register/#payment.
+>
+> Your place is confirmed once we receive your payment.
+
 ## Free initiations and trial classes
 
 On `/try-forro/`, the dates come from the programme. The Google Form's

@@ -1762,6 +1762,13 @@ body#classes {
         color: var(--ink-soft);
       }
 
+      > .registration-action a {
+        min-height: 2.125rem;
+        padding: 0.25rem 0.65rem;
+        font-size: 0.9375rem;
+        line-height: 1.2;
+      }
+
       &::before {
         position: absolute;
         inset: 0 auto 0 0;
@@ -2157,6 +2164,113 @@ body#venues {
 }
 
 body#register {
+  #registration {
+    form:not([hidden]),
+    .groups,
+    fieldset:not([hidden]),
+    label:has(select),
+    output {
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    form:not([hidden]),
+    .groups {
+      gap: 1rem;
+    }
+
+    .groups {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    }
+
+    fieldset {
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    legend,
+    label {
+      font-weight: 700;
+    }
+
+    select {
+      width: 100%;
+      max-width: 28rem;
+      min-height: 2.75rem;
+      padding: 0.4rem;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--ink-soft);
+      border-radius: var(--radius);
+    }
+
+    output {
+      padding: 0.8rem;
+      background: var(--surface-highlight);
+      border-left: 0.25rem solid var(--gold);
+
+      strong {
+        font-size: 1.3rem;
+      }
+    }
+  }
+
+  #application {
+    button {
+      min-height: 2.75rem;
+      padding: 0.45rem 0.85rem;
+      font-weight: 700;
+      color: var(--light-text);
+      cursor: pointer;
+      background: var(--brand-navy);
+      border: 0;
+      border-radius: var(--radius);
+
+      &:disabled {
+        color: var(--ink);
+        cursor: default;
+        background: var(--surface);
+      }
+    }
+
+    iframe {
+      width: 100%;
+      border: 0;
+    }
+  }
+
+  #payment {
+    details {
+      summary {
+        width: fit-content;
+        color: var(--brand-navy);
+        cursor: pointer;
+      }
+
+      dt {
+        font-weight: 700;
+      }
+
+      dd {
+        margin: 0 0 0.6rem;
+      }
+
+      button {
+        min-height: 2rem;
+        padding: 0.2rem 0.5rem;
+        color: var(--brand-navy);
+        background: var(--surface);
+        border: 1px solid var(--line);
+      }
+
+      canvas {
+        max-width: 100%;
+        height: auto;
+      }
+    }
+  }
+
   .free-intro-promotion {
     display: grid;
     gap: 0.75rem;

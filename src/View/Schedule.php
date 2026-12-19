@@ -13,6 +13,18 @@ final class Schedule
         return '<a href="' . \htmlspecialchars($url) . '">' . \htmlspecialchars($label) . '</a>';
     }
 
+    private static function registrationLink(array $term, array $session, string $course): void
+    {
+        if (!($term["registrationOpen"] ?? false) || isset($session["event"])) {
+            return;
+        }
+
+        $label = "Register for $course on " . \ucfirst($session["day"]) . " at " . \explode("-", $session["time"])[0];
+        ?>
+        <p class="registration-action"><a href="/register/?class=<?php echo \rawurlencode(Programme::groupId($term, $session)); ?>#registration" aria-label="<?php echo \htmlspecialchars($label); ?>">Register</a></p>
+        <?php
+    }
+
     public static function date(string $date): string
     {
         return "<time datetime=\"$date\">" . (new \DateTimeImmutable($date))->format("M j") . "</time>";
@@ -157,6 +169,9 @@ final class Schedule
 
                             ?>
                             <?php self::portraits($session, $data["teachers"]); ?>
+                            <?php if (!$byVenue) {
+                                self::registrationLink($term, $session, $info["title"] ?? $course);
+                            } ?>
                         </article>
                     </li>
                 <?php }
@@ -240,6 +255,7 @@ final class Schedule
 
                                         ?>
                                         <?php self::portraits($session, $data["teachers"]); ?>
+                                        <?php self::registrationLink($term, $session, $info["title"] ?? $course); ?>
                                     </article>
                                 <?php }
 
